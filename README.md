@@ -1,7 +1,7 @@
 # 📊 DATASUS - SIGTAP Unified Table
 
 [![Sync Status](https://github.com/btran12/SIGTAP/actions/workflows/sync-datasus.yml/badge.svg)](https://github.com/btran12/SIGTAP/actions/workflows/sync-datasus.yml)
-[![Last Update](https://img.shields.io/badge/last%20update-2026--12--03-blue)](https://github.com/btran12/SIGTAP/commits/main)
+[![Last Update](https://img.shields.io/badge/last%20update-2026--12--04-blue)](https://github.com/btran12/SIGTAP/commits/main)
 
 Automated repository mirroring the files of the **Unified Table of the Procedures Table Management System (SIGTAP)** from DATASUS.
 
@@ -92,6 +92,6 @@ This repository only facilitates access to the official files.
 
 <div align="center">
 
-**🤖 Automatically updated** | Last run: 2026-12-03 07:05:40 BRT
+**🤖 Automatically updated** | Last run: 2026-12-04 13:49:53 BRT
 
 </div>
