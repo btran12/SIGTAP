@@ -1,7 +1,7 @@
 # 📊 DATASUS - SIGTAP Unified Table
 
 [![Sync Status](https://github.com/btran12/SIGTAP/actions/workflows/sync-datasus.yml/badge.svg)](https://github.com/btran12/SIGTAP/actions/workflows/sync-datasus.yml)
-[![Last Update](https://img.shields.io/badge/last%20update-2026--12--27-blue)](https://github.com/btran12/SIGTAP/commits/main)
+[![Last Update](https://img.shields.io/badge/last%20update-2026--12--28-blue)](https://github.com/btran12/SIGTAP/commits/main)
 
 Automated repository mirroring the files of the **Unified Table of the Procedures Table Management System (SIGTAP)** from DATASUS.
 
@@ -27,17 +27,17 @@ Open `index.html` and use the 🔔 button to enable on-device notifications when
 
 ## 📄 Technical Notes
 
-> **Total:** 227 documents
+> **Total:** 228 documents
 
 All available technical notes are in the [`notastecnicas/`](./notastecnicas/) folder
 
 ### Latest Notes
 
+- [`nota_tecnica_cgsi_sigtap_2026_12.pdf`](https://github.com/btran12/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_12.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_11.pdf`](https://github.com/btran12/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_11.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_10.pdf`](https://github.com/btran12/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_10.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_09.pdf`](https://github.com/btran12/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_09.pdf)
 - [`nota_tecnica_cgsi_sigtap_2026_08.pdf`](https://github.com/btran12/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_08.pdf)
-- [`nota_tecnica_cgsi_sigtap_2026_07.pdf`](https://github.com/btran12/SIGTAP/blob/main/notastecnicas/nota_tecnica_cgsi_sigtap_2026_07.pdf)
 
 ## 📖 About SIGTAP
 
@@ -92,6 +92,6 @@ This repository only facilitates access to the official files.
 
 <div align="center">
 
-**🤖 Automatically updated** | Last run: 2026-12-27 12:14:46 BRT
+**🤖 Automatically updated** | Last run: 2026-12-28 15:51:44 BRT
 
 </div>
