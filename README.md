@@ -1,7 +1,7 @@
 # 📊 DATASUS - SIGTAP Unified Table
 
 [![Sync Status](https://github.com/btran12/SIGTAP/actions/workflows/sync-datasus.yml/badge.svg)](https://github.com/btran12/SIGTAP/actions/workflows/sync-datasus.yml)
-[![Last Update](https://img.shields.io/badge/last%20update-2026--12--30-blue)](https://github.com/btran12/SIGTAP/commits/main)
+[![Last Update](https://img.shields.io/badge/last%20update-2026--12--31-blue)](https://github.com/btran12/SIGTAP/commits/main)
 
 Automated repository mirroring the files of the **Unified Table of the Procedures Table Management System (SIGTAP)** from DATASUS.
 
@@ -11,7 +11,7 @@ Automated repository mirroring the files of the **Unified Table of the Procedure
 
 | File | Period | Size | Download |
 |------|--------|------|----------|
-| `TabelaUnificada_202612_v2612301205.zip` | December/2026 | 2.1M | [⬇️ Download](https://github.com/btran12/SIGTAP/raw/main/tabelas/TabelaUnificada_202612_v2612301205.zip) |
+| `TabelaUnificada_202612_v2612301454.zip` | December/2026 | 2.1M | [⬇️ Download](https://github.com/btran12/SIGTAP/raw/main/tabelas/TabelaUnificada_202612_v2612301454.zip) |
 | `TabelaUnificada_202611_v2612231724.zip` | November/2026 | 2.1M | [⬇️ Download](https://github.com/btran12/SIGTAP/raw/main/tabelas/TabelaUnificada_202611_v2612231724.zip) |
 | `TabelaUnificada_202610_v2612231715.zip` | October/2026 | 2.1M | [⬇️ Download](https://github.com/btran12/SIGTAP/raw/main/tabelas/TabelaUnificada_202610_v2612231715.zip) |
 | `TabelaUnificada_202609_v2612231544.zip` | September/2026 | 2.1M | [⬇️ Download](https://github.com/btran12/SIGTAP/raw/main/tabelas/TabelaUnificada_202609_v2612231544.zip) |
@@ -92,6 +92,6 @@ This repository only facilitates access to the official files.
 
 <div align="center">
 
-**🤖 Automatically updated** | Last run: 2026-12-30 12:57:08 BRT
+**🤖 Automatically updated** | Last run: 2026-12-31 13:13:43 BRT
 
 </div>
